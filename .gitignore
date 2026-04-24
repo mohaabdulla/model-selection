@@ -1,0 +1,5 @@
+ex00/
+__pycache__/
+*.pyc
+validation_curve*.png
+learning_curve*.png
